@@ -8,21 +8,21 @@ export default {
     extend: {
       colors: {
         brand: {
-          red: '#DC2626',
-          'red-dark': '#B91C1C',
-          'red-deep': '#881337',
-          orange: '#EA580C',
-          'orange-light': '#F97316',
-          amber: '#F59E0B',
-          'amber-light': '#FBBF24',
-          cream: '#FFFDF9',
-          'cream-warm': '#FFF8ED',
-          'cream-dark': '#F5EBE1',
+          red: '#166534',
+          'red-dark': '#14532D',
+          'red-deep': '#064E3B',
+          orange: '#15803D',
+          'orange-light': '#22C55E',
+          amber: '#84CC16',
+          'amber-light': '#A3E635',
+          cream: '#F8FAF8',
+          'cream-warm': '#F0FDF4',
+          'cream-dark': '#E2EDE4',
           charcoal: '#111827',
           'charcoal-light': '#1F2937',
           'charcoal-deep': '#0A0F1D',
-          veg: '#16A34A',
-          nonveg: '#DC2626'
+          veg: '#15803D',
+          nonveg: '#B91C1C'
         }
       },
       fontFamily: {
@@ -30,11 +30,11 @@ export default {
         display: ['Outfit', 'Poppins', 'sans-serif'],
       },
       boxShadow: {
-        'soft': '0 4px 20px -2px rgba(220, 38, 38, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.04)',
+        'soft': '0 4px 20px -2px rgba(22, 101, 52, 0.08), 0 2px 6px -1px rgba(0, 0, 0, 0.04)',
         'card': '0 8px 30px -4px rgba(17, 24, 39, 0.08), 0 2px 8px -2px rgba(17, 24, 39, 0.04)',
-        'hover': '0 20px 40px -8px rgba(220, 38, 38, 0.2), 0 8px 16px -4px rgba(17, 24, 39, 0.08)',
-        'glow-red': '0 0 25px -4px rgba(220, 38, 38, 0.45)',
-        'glow-orange': '0 0 25px -4px rgba(234, 88, 12, 0.45)',
+        'hover': '0 20px 40px -8px rgba(22, 101, 52, 0.16), 0 8px 16px -4px rgba(17, 24, 39, 0.08)',
+        'glow-red': '0 0 25px -4px rgba(22, 101, 52, 0.3)',
+        'glow-orange': '0 0 25px -4px rgba(21, 128, 61, 0.3)',
       },
       animation: {
         'float-slow': 'float 4s ease-in-out infinite',
